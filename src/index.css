@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Tiro Devanagari Marathi", "Plus Jakarta Sans", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+
+  --color-plum-950: #240B30;
+  --color-plum-900: #2D1039;
+  --color-plum-800: #4A1D5E;
+  --color-plum-700: #6B21A8;
+  --color-plum-600: #7E22CE;
+  --color-plum-100: #F3E8F9;
+  --color-plum-50: #F9F3FC;
+
+  --color-rose-700: #9D174D;
+  --color-rose-600: #BE185D;
+  --color-rose-500: #DB2777;
+  --color-rose-100: #FCE7F3;
+  --color-rose-50: #FDF2F8;
+
+  --color-ink-muted: #5A4366;
+  --color-hairline: #ECDDED;
+  --color-canvas-soft: #FCF8FC;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, .font-display-serif {
+    font-family: var(--font-display);
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #2D1039;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #BE185D;
+    outline-offset: 2px;
+  }
+}
+
+.whatsapp-shadow {
+  box-shadow: 0 10px 26px -6px rgba(21, 128, 61, 0.38), 0 4px 10px -2px rgba(21, 128, 61, 0.22);
+}
+
+.portrait-shadow {
+  box-shadow: 0 24px 50px -20px rgba(74, 29, 94, 0.22), 0 8px 20px -10px rgba(190, 24, 93, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
